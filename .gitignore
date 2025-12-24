@@ -1,0 +1,19 @@
+# Object files
+*.o
+
+# Executable
+tedit
+
+# Test files
+test.txt
+*.pyc
+__pycache__/
+
+# Editor backup files
+*~
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+
